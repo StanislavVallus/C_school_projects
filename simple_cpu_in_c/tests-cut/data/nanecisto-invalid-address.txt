@@ -1,0 +1,7 @@
+; Test from assignemnt
+;  → Run of ‹cpuRun()› on invalid address
+
+movr c 42 ; Make loop jump.
+loop -112 ; Jump to an invalid address.
+
+; vi:syntax=asm

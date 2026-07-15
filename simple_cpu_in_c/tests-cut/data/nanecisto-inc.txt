@@ -1,0 +1,6 @@
+; Simple instructions
+;  → Arithmetic instructions
+
+inc a
+
+; vi:syntax=asm

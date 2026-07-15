@@ -1,0 +1,9 @@
+; Simple instructions
+;  → swap instruction
+
+swap a b
+swap b c
+swap c d
+swap d a
+
+; vi:syntax=asm

@@ -1,0 +1,8 @@
+; Simple instructions
+;  → stack instructions
+
+push b
+store c 0
+pop d
+
+; vi:syntax=asm

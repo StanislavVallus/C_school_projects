@@ -1,0 +1,16 @@
+; Run of emulator
+;  → Run of ‹cpuRun()› on count of instructions
+
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+halt
+
+; vi:syntax=asm
+

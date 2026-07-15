@@ -1,0 +1,6 @@
+; Simple instructions
+;  → Basic instructions
+
+halt
+
+; vi:syntax=asm

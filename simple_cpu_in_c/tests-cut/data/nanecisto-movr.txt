@@ -1,0 +1,30 @@
+; Simple instructions
+;  → movr instruction
+
+; reg a, positive numbers
+movr a 1
+movr a 256
+movr a 65535
+
+; reg a, null
+movr a 0
+
+; reg b
+movr b 1
+movr b 256
+movr b 65535
+movr b 0
+
+; reg c
+movr c 1
+movr c 256
+movr c 65535
+movr c 0
+
+; reg d
+movr d 1
+movr d 256
+movr d 65535
+movr d 0
+
+; vi:syntax=asm
